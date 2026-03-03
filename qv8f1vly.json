@@ -1,0 +1,1319 @@
+{
+  "@id": "_:n1",
+  "@type": "doi:feeb33ad3e4440682a4d",
+  "doi:feeb33ad3e4440682a4d#is_implemented_by": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/cc03a9cd-7406-4e99-b37d-2a46adda6d82/download/cnfv9km9.r",
+  "doi:feeb33ad3e4440682a4d#has_part": {
+    "@id": "_:n2",
+    "@type": "doi:5b66cb584b974b186f37",
+    "doi:5b66cb584b974b186f37#has_output": {
+      "@id": "_:n3",
+      "@type": "doi:aff130c76e68ead3862e",
+      "doi:aff130c76e68ead3862e#has_expression": {
+        "@id": "_:n4",
+        "@type": "doi:1f20e66b17a6eb7c2baf",
+        "doi:1f20e66b17a6eb7c2baf#source_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/3615fd2a-bb19-43a8-97bf-500caa8b7d1f/download/mglwwch3.png"
+      },
+      "doi:aff130c76e68ead3862e#has_characteristic": {
+        "@id": "_:n5",
+        "@type": "doi:31483624b5c80014b6c7",
+        "doi:31483624b5c80014b6c7#number_of_columns": 2,
+        "doi:31483624b5c80014b6c7#number_of_rows": 5
+      },
+      "doi:aff130c76e68ead3862e#has_part": [
+        {
+          "@id": "_:n6",
+          "@type": "doi:cceac5fb8acf5ade2bf5",
+          "doi:cceac5fb8acf5ade2bf5#label": "GeographicalRegion"
+        },
+        {
+          "@id": "_:n7",
+          "@type": "doi:cceac5fb8acf5ade2bf5",
+          "doi:cceac5fb8acf5ade2bf5#label": "median_val"
+        },
+        {
+          "@id": "_:n8",
+          "@type": "doi:cceac5fb8acf5ade2bf5",
+          "doi:cceac5fb8acf5ade2bf5#label": "label"
+        },
+        {
+          "@id": "_:n9",
+          "@type": "doi:cceac5fb8acf5ade2bf5",
+          "doi:cceac5fb8acf5ade2bf5#label": "GeographicalRegion_label"
+        },
+        {
+          "@id": "_:n10",
+          "@type": "doi:cceac5fb8acf5ade2bf5",
+          "doi:cceac5fb8acf5ade2bf5#label": "upper"
+        },
+        {
+          "@id": "_:n11",
+          "@type": "doi:cceac5fb8acf5ade2bf5",
+          "doi:cceac5fb8acf5ade2bf5#label": "ymax"
+        },
+        {
+          "@id": "_:n12",
+          "@type": "doi:cceac5fb8acf5ade2bf5",
+          "doi:cceac5fb8acf5ade2bf5#label": "n"
+        }
+      ],
+      "doi:aff130c76e68ead3862e#source_table": {
+        "@type": "doi:0424f6e7026fa4bc2c4a",
+        "tab_label": "Table",
+        "columns": [
+          {
+            "@type": "doi:65ba00e95e60fb8971e6",
+            "col_number": 1,
+            "col_titles": "GeographicalRegion_label",
+            "@id": "_:n13"
+          },
+          {
+            "@type": "doi:65ba00e95e60fb8971e6",
+            "col_number": 2,
+            "col_titles": "median_val",
+            "@id": "_:n14"
+          }
+        ],
+        "rows": [
+          {
+            "@type": "doi:9bf7a8e8909bfd491b38",
+            "row_number": 1,
+            "row_titles": "1",
+            "@id": "_:n15",
+            "cells": [
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n16",
+                "value": "East Asia (2/2)",
+                "column": "_:n13"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n17",
+                "value": "-47.15",
+                "column": "_:n14"
+              }
+            ]
+          },
+          {
+            "@type": "doi:9bf7a8e8909bfd491b38",
+            "row_number": 2,
+            "row_titles": "2",
+            "@id": "_:n18",
+            "cells": [
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n19",
+                "value": "South Asia (1/1)",
+                "column": "_:n13"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n20",
+                "value": "-47",
+                "column": "_:n14"
+              }
+            ]
+          },
+          {
+            "@type": "doi:9bf7a8e8909bfd491b38",
+            "row_number": 3,
+            "row_titles": "3",
+            "@id": "_:n21",
+            "cells": [
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n22",
+                "value": "Europe (1/2)",
+                "column": "_:n13"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n23",
+                "value": "-61.9",
+                "column": "_:n14"
+              }
+            ]
+          },
+          {
+            "@type": "doi:9bf7a8e8909bfd491b38",
+            "row_number": 4,
+            "row_titles": "4",
+            "@id": "_:n24",
+            "cells": [
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n25",
+                "value": "North America (2/3)",
+                "column": "_:n13"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n26",
+                "value": "-25",
+                "column": "_:n14"
+              }
+            ]
+          },
+          {
+            "@type": "doi:9bf7a8e8909bfd491b38",
+            "row_number": 5,
+            "row_titles": "5",
+            "@id": "_:n27",
+            "cells": [
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n28",
+                "value": "Oceania (1/2)",
+                "column": "_:n13"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n29",
+                "value": "-65.55",
+                "column": "_:n14"
+              }
+            ]
+          }
+        ],
+        "@id": "_:n30"
+      }
+    },
+    "doi:5b66cb584b974b186f37#has_input": {
+      "@id": "_:n31",
+      "@type": "doi:aff130c76e68ead3862e",
+      "doi:aff130c76e68ead3862e#has_characteristic": {
+        "@id": "_:n32",
+        "@type": "doi:31483624b5c80014b6c7",
+        "doi:31483624b5c80014b6c7#number_of_columns": 15,
+        "doi:31483624b5c80014b6c7#number_of_rows": 10
+      },
+      "doi:aff130c76e68ead3862e#has_part": [
+        {
+          "@id": "_:n33",
+          "@type": "doi:cceac5fb8acf5ade2bf5",
+          "doi:cceac5fb8acf5ade2bf5#label": "Country"
+        },
+        {
+          "@id": "_:n34",
+          "@type": "doi:cceac5fb8acf5ade2bf5",
+          "doi:cceac5fb8acf5ade2bf5#label": "BC_prcnt_change"
+        }
+      ],
+      "doi:aff130c76e68ead3862e#source_table": {
+        "@type": "doi:0424f6e7026fa4bc2c4a",
+        "tab_label": "Table",
+        "columns": [
+          {
+            "@type": "doi:65ba00e95e60fb8971e6",
+            "col_number": 1,
+            "col_titles": "StudyStartDate",
+            "@id": "_:n35"
+          },
+          {
+            "@type": "doi:65ba00e95e60fb8971e6",
+            "col_number": 2,
+            "col_titles": "StudyEndDate",
+            "@id": "_:n36"
+          },
+          {
+            "@type": "doi:65ba00e95e60fb8971e6",
+            "col_number": 3,
+            "col_titles": "FirstAuthor",
+            "@id": "_:n37"
+          },
+          {
+            "@type": "doi:65ba00e95e60fb8971e6",
+            "col_number": 4,
+            "col_titles": "DOI",
+            "@id": "_:n38"
+          },
+          {
+            "@type": "doi:65ba00e95e60fb8971e6",
+            "col_number": 5,
+            "col_titles": "AdditionalDetails",
+            "@id": "_:n39"
+          },
+          {
+            "@type": "doi:65ba00e95e60fb8971e6",
+            "col_number": 6,
+            "col_titles": "City",
+            "@id": "_:n40"
+          },
+          {
+            "@type": "doi:65ba00e95e60fb8971e6",
+            "col_number": 7,
+            "col_titles": "Country",
+            "@id": "_:n41"
+          },
+          {
+            "@type": "doi:65ba00e95e60fb8971e6",
+            "col_number": 8,
+            "col_titles": "GeographicalRegion",
+            "@id": "_:n42"
+          },
+          {
+            "@type": "doi:65ba00e95e60fb8971e6",
+            "col_number": 9,
+            "col_titles": "methods",
+            "@id": "_:n43"
+          },
+          {
+            "@type": "doi:65ba00e95e60fb8971e6",
+            "col_number": 10,
+            "col_titles": "platform",
+            "@id": "_:n44"
+          },
+          {
+            "@type": "doi:65ba00e95e60fb8971e6",
+            "col_number": 11,
+            "col_titles": "StringencyIndex",
+            "@id": "_:n45"
+          },
+          {
+            "@type": "doi:65ba00e95e60fb8971e6",
+            "col_number": 12,
+            "col_titles": "BC_prcnt_change",
+            "@id": "_:n46"
+          },
+          {
+            "@type": "doi:65ba00e95e60fb8971e6",
+            "col_number": 13,
+            "col_titles": "BC_prcnt_change_er",
+            "@id": "_:n47"
+          },
+          {
+            "@type": "doi:65ba00e95e60fb8971e6",
+            "col_number": 14,
+            "col_titles": "label",
+            "@id": "_:n48"
+          },
+          {
+            "@type": "doi:65ba00e95e60fb8971e6",
+            "col_number": 15,
+            "col_titles": "GeographicalRegion_label",
+            "@id": "_:n49"
+          }
+        ],
+        "rows": [
+          {
+            "@type": "doi:9bf7a8e8909bfd491b38",
+            "row_number": 1,
+            "row_titles": "1",
+            "@id": "_:n50",
+            "cells": [
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n51",
+                "value": "2020-03-23",
+                "column": "_:n35"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n52",
+                "value": "2020-04-05",
+                "column": "_:n36"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n53",
+                "value": "Collivignarelli, M. C.",
+                "column": "_:n37"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n54",
+                "value": "10.1016/j.scitotenv.2020.139280",
+                "column": "_:n38"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n55",
+                "value": "",
+                "column": "_:n39"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n56",
+                "value": "Milan",
+                "column": "_:n40"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n57",
+                "value": "Italy",
+                "column": "_:n41"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n58",
+                "value": "Europe",
+                "column": "_:n42"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n59",
+                "value": "Direct Comparison to a Reference Period: Meteorology discussed, not quantified",
+                "column": "_:n43"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n60",
+                "value": "Ground-based",
+                "column": "_:n44"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n61",
+                "value": "91.67",
+                "column": "_:n45"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n62",
+                "value": "-66.3",
+                "column": "_:n46"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n63",
+                "value": null,
+                "column": "_:n47"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n64",
+                "value": "Europe (1/2)",
+                "column": "_:n48"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n65",
+                "value": "Europe (1/2)",
+                "column": "_:n49"
+              }
+            ]
+          },
+          {
+            "@type": "doi:9bf7a8e8909bfd491b38",
+            "row_number": 2,
+            "row_titles": "2",
+            "@id": "_:n66",
+            "cells": [
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n67",
+                "value": "2020-03-09",
+                "column": "_:n35"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n68",
+                "value": "2020-03-23",
+                "column": "_:n36"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n69",
+                "value": "Collivignarelli, M. C.",
+                "column": "_:n37"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n70",
+                "value": "10.1016/j.scitotenv.2020.139280",
+                "column": "_:n38"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n71",
+                "value": "",
+                "column": "_:n39"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n72",
+                "value": "Milan",
+                "column": "_:n40"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n73",
+                "value": "Italy",
+                "column": "_:n41"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n74",
+                "value": "Europe",
+                "column": "_:n42"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n75",
+                "value": "Direct Comparison to a Reference Period: Meteorology discussed, not quantified",
+                "column": "_:n43"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n76",
+                "value": "Ground-based",
+                "column": "_:n44"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n77",
+                "value": "86.02",
+                "column": "_:n45"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n78",
+                "value": "-57.5",
+                "column": "_:n46"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n79",
+                "value": null,
+                "column": "_:n47"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n80",
+                "value": "Europe (1/2)",
+                "column": "_:n48"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n81",
+                "value": "Europe (1/2)",
+                "column": "_:n49"
+              }
+            ]
+          },
+          {
+            "@type": "doi:9bf7a8e8909bfd491b38",
+            "row_number": 3,
+            "row_titles": "3",
+            "@id": "_:n82",
+            "cells": [
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n83",
+                "value": "2020-01-27",
+                "column": "_:n35"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n84",
+                "value": "2020-02-24",
+                "column": "_:n36"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n85",
+                "value": "Wang, Honglei",
+                "column": "_:n37"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n86",
+                "value": "10.1016/j.jes.2020.09.019",
+                "column": "_:n38"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n87",
+                "value": "Yangtze River Delta",
+                "column": "_:n39"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n88",
+                "value": "other",
+                "column": "_:n40"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n89",
+                "value": "China",
+                "column": "_:n41"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n90",
+                "value": "East Asia",
+                "column": "_:n42"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n91",
+                "value": "Direct Comparison to a Reference Period: Meteorology discussed, not quantified",
+                "column": "_:n43"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n92",
+                "value": "both",
+                "column": "_:n44"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n93",
+                "value": "75.08",
+                "column": "_:n45"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n94",
+                "value": "-53.3",
+                "column": "_:n46"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n95",
+                "value": null,
+                "column": "_:n47"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n96",
+                "value": "East Asia (2/2)",
+                "column": "_:n48"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n97",
+                "value": "East Asia (2/2)",
+                "column": "_:n49"
+              }
+            ]
+          },
+          {
+            "@type": "doi:9bf7a8e8909bfd491b38",
+            "row_number": 4,
+            "row_titles": "4",
+            "@id": "_:n98",
+            "cells": [
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n99",
+                "value": "2020-04-22",
+                "column": "_:n35"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n100",
+                "value": "2020-05-31",
+                "column": "_:n36"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n101",
+                "value": "Panda, Subhasmita",
+                "column": "_:n37"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n102",
+                "value": "10.1007/s11869-020-00916-5",
+                "column": "_:n38"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n103",
+                "value": "",
+                "column": "_:n39"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n104",
+                "value": "Bhubaneswar",
+                "column": "_:n40"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n105",
+                "value": "India",
+                "column": "_:n41"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n106",
+                "value": "South Asia",
+                "column": "_:n42"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n107",
+                "value": "Direct Comparison to a Reference Period: Meteorology discussed, not quantified",
+                "column": "_:n43"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n108",
+                "value": "Ground-based",
+                "column": "_:n44"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n109",
+                "value": "85.28",
+                "column": "_:n45"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n110",
+                "value": "-47",
+                "column": "_:n46"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n111",
+                "value": null,
+                "column": "_:n47"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n112",
+                "value": "South Asia (1/1)",
+                "column": "_:n48"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n113",
+                "value": "South Asia (1/1)",
+                "column": "_:n49"
+              }
+            ]
+          },
+          {
+            "@type": "doi:9bf7a8e8909bfd491b38",
+            "row_number": 5,
+            "row_titles": "5",
+            "@id": "_:n114",
+            "cells": [
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n115",
+                "value": "2020-03-24",
+                "column": "_:n35"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n116",
+                "value": "2020-05-14",
+                "column": "_:n36"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n117",
+                "value": "Hudda, Neelakshi",
+                "column": "_:n37"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n118",
+                "value": "10.1016/j.scitotenv.2020.140931",
+                "column": "_:n38"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n119",
+                "value": "",
+                "column": "_:n39"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n120",
+                "value": "Massachusetts",
+                "column": "_:n40"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n121",
+                "value": "USA",
+                "column": "_:n41"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n122",
+                "value": "North America",
+                "column": "_:n42"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n123",
+                "value": "Direct Comparison to a Reference Period: Meteorology discussed, not quantified",
+                "column": "_:n43"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n124",
+                "value": "Ground-based",
+                "column": "_:n44"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n125",
+                "value": "75.73",
+                "column": "_:n45"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n126",
+                "value": "-34",
+                "column": "_:n46"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n127",
+                "value": null,
+                "column": "_:n47"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n128",
+                "value": "North America (2/3)",
+                "column": "_:n48"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n129",
+                "value": "North America (2/3)",
+                "column": "_:n49"
+              }
+            ]
+          },
+          {
+            "@type": "doi:9bf7a8e8909bfd491b38",
+            "row_number": 6,
+            "row_titles": "6",
+            "@id": "_:n130",
+            "cells": [
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n131",
+                "value": "2020-03-26",
+                "column": "_:n35"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n132",
+                "value": "2020-04-17",
+                "column": "_:n36"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n133",
+                "value": "Patel, Hamesh",
+                "column": "_:n37"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n134",
+                "value": "10.1016/j.scitotenv.2020.141129",
+                "column": "_:n38"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n135",
+                "value": "Auckland (centURB)",
+                "column": "_:n39"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n136",
+                "value": "Auckland",
+                "column": "_:n40"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n137",
+                "value": "New Zealand",
+                "column": "_:n41"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n138",
+                "value": "Oceania",
+                "column": "_:n42"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n139",
+                "value": "Direct Comparison to a Reference Period: Meteorology discussed, not quantified",
+                "column": "_:n43"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n140",
+                "value": "Ground-based",
+                "column": "_:n44"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n141",
+                "value": "96.3",
+                "column": "_:n45"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n142",
+                "value": "-75.4",
+                "column": "_:n46"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n143",
+                "value": null,
+                "column": "_:n47"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n144",
+                "value": "Oceania (1/2)",
+                "column": "_:n48"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n145",
+                "value": "Oceania (1/2)",
+                "column": "_:n49"
+              }
+            ]
+          },
+          {
+            "@type": "doi:9bf7a8e8909bfd491b38",
+            "row_number": 7,
+            "row_titles": "7",
+            "@id": "_:n146",
+            "cells": [
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n147",
+                "value": "2020-03-26",
+                "column": "_:n35"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n148",
+                "value": "2020-04-17",
+                "column": "_:n36"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n149",
+                "value": "Patel, Hamesh",
+                "column": "_:n37"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n150",
+                "value": "10.1016/j.scitotenv.2020.141129",
+                "column": "_:n38"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n151",
+                "value": "Auckland (subURB)",
+                "column": "_:n39"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n152",
+                "value": "Auckland",
+                "column": "_:n40"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n153",
+                "value": "New Zealand",
+                "column": "_:n41"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n154",
+                "value": "Oceania",
+                "column": "_:n42"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n155",
+                "value": "Direct Comparison to a Reference Period: Meteorology discussed, not quantified",
+                "column": "_:n43"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n156",
+                "value": "Ground-based",
+                "column": "_:n44"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n157",
+                "value": "96.3",
+                "column": "_:n45"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n158",
+                "value": "-55.7",
+                "column": "_:n46"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n159",
+                "value": null,
+                "column": "_:n47"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n160",
+                "value": "Oceania (1/2)",
+                "column": "_:n48"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n161",
+                "value": "Oceania (1/2)",
+                "column": "_:n49"
+              }
+            ]
+          },
+          {
+            "@type": "doi:9bf7a8e8909bfd491b38",
+            "row_number": 8,
+            "row_titles": "8",
+            "@id": "_:n162",
+            "cells": [
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n163",
+                "value": "2020-02-17",
+                "column": "_:n35"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n164",
+                "value": "2020-05-31",
+                "column": "_:n36"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n165",
+                "value": "Xiang, Jianbang",
+                "column": "_:n37"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n166",
+                "value": "10.1016/j.scitotenv.2020.141325",
+                "column": "_:n38"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n167",
+                "value": "Seattle (withouth weather correction)",
+                "column": "_:n39"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n168",
+                "value": "Seattle",
+                "column": "_:n40"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n169",
+                "value": "USA",
+                "column": "_:n41"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n170",
+                "value": "North America",
+                "column": "_:n42"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n171",
+                "value": "Accounting for Effects of Meteorology, Atmospheric Chemistry, and Long-term Trends",
+                "column": "_:n43"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n172",
+                "value": "Ground-based",
+                "column": "_:n44"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n173",
+                "value": "72.6",
+                "column": "_:n45"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n174",
+                "value": "-25",
+                "column": "_:n46"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n175",
+                "value": null,
+                "column": "_:n47"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n176",
+                "value": "North America (2/3)",
+                "column": "_:n48"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n177",
+                "value": "North America (2/3)",
+                "column": "_:n49"
+              }
+            ]
+          },
+          {
+            "@type": "doi:9bf7a8e8909bfd491b38",
+            "row_number": 9,
+            "row_titles": "9",
+            "@id": "_:n178",
+            "cells": [
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n179",
+                "value": "2020-02-17",
+                "column": "_:n35"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n180",
+                "value": "2020-05-31",
+                "column": "_:n36"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n181",
+                "value": "Xiang, Jianbang",
+                "column": "_:n37"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n182",
+                "value": "10.1016/j.scitotenv.2020.141325",
+                "column": "_:n38"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n183",
+                "value": "Seattle (with weather correction)",
+                "column": "_:n39"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n184",
+                "value": "Seattle",
+                "column": "_:n40"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n185",
+                "value": "USA",
+                "column": "_:n41"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n186",
+                "value": "North America",
+                "column": "_:n42"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n187",
+                "value": "Accounting for Effects of Meteorology, Atmospheric Chemistry, and Long-term Trends",
+                "column": "_:n43"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n188",
+                "value": "Ground-based",
+                "column": "_:n44"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n189",
+                "value": "72.6",
+                "column": "_:n45"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n190",
+                "value": "-6",
+                "column": "_:n46"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n191",
+                "value": "2",
+                "column": "_:n47"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n192",
+                "value": "North America (2/3)",
+                "column": "_:n48"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n193",
+                "value": "North America (2/3)",
+                "column": "_:n49"
+              }
+            ]
+          },
+          {
+            "@type": "doi:9bf7a8e8909bfd491b38",
+            "row_number": 10,
+            "row_titles": "10",
+            "@id": "_:n194",
+            "cells": [
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n195",
+                "value": "2020-01-23",
+                "column": "_:n35"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n196",
+                "value": "2020-03-15",
+                "column": "_:n36"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n197",
+                "value": "Liu, Yongchun",
+                "column": "_:n37"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n198",
+                "value": "10.1016/j.scitotenv.2020.141025",
+                "column": "_:n38"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n199",
+                "value": "Hebei @ Shijiazhuang University",
+                "column": "_:n39"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n200",
+                "value": "other",
+                "column": "_:n40"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n201",
+                "value": "China",
+                "column": "_:n41"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n202",
+                "value": "East Asia",
+                "column": "_:n42"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n203",
+                "value": "Direct Comparison to a Reference Period: Meteorology discussed, not quantified",
+                "column": "_:n43"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n204",
+                "value": "Ground-based",
+                "column": "_:n44"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n205",
+                "value": "75.57",
+                "column": "_:n45"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n206",
+                "value": "-41",
+                "column": "_:n46"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n207",
+                "value": null,
+                "column": "_:n47"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n208",
+                "value": "East Asia (2/2)",
+                "column": "_:n48"
+              },
+              {
+                "@type": "doi:4607bc7c42ac8db29bfc",
+                "@id": "_:n209",
+                "value": "East Asia (2/2)",
+                "column": "_:n49"
+              }
+            ]
+          }
+        ],
+        "@id": "_:n210"
+      },
+      "doi:aff130c76e68ead3862e#label": "Data set with studies across different countries documenting change of BC concentration."
+    },
+    "doi:5b66cb584b974b186f37#executes": {
+      "@id": "_:n211",
+      "@type": "doi:abef9f1c0d48853f3e51",
+      "doi:abef9f1c0d48853f3e51#has_support_url": "https://www.rdocumentation.org/packages/dplyr/versions/0.7.8/topics/summarise",
+      "doi:abef9f1c0d48853f3e51#is_implemented_by": "temp_analysis %>% group_by(GeographicalRegion) %>% summarise(median_val=median(BC_prcnt_change, na.rm=TRUE), .groups=\"drop\")",
+      "doi:abef9f1c0d48853f3e51#part_of": {
+        "@id": "_:n212",
+        "@type": "doi:4b99260369df9110f9bd",
+        "doi:4b99260369df9110f9bd#has_support_url": "https://cran.r-project.org/web/packages/dplyr/index.html",
+        "doi:4b99260369df9110f9bd#part_of": {
+          "@id": "_:n213",
+          "@type": "doi:c981d125d1a564c9f573",
+          "doi:c981d125d1a564c9f573#has_support_url": "https://www.r-project.org",
+          "doi:c981d125d1a564c9f573#version_info": "4.5.0",
+          "doi:c981d125d1a564c9f573#label": "R"
+        },
+        "doi:4b99260369df9110f9bd#version_info": "1.1.4",
+        "doi:4b99260369df9110f9bd#label": "dplyr"
+      },
+      "doi:abef9f1c0d48853f3e51#label": "summarise"
+    },
+    "doi:5b66cb584b974b186f37#label": "Median values of change of pollutants across datasets by region (BC)."
+  },
+  "@context": {
+    "doi": "https://doi.org/21.T11969/",
+    "columns": "https://doi.org/21.T11969/0424f6e7026fa4bc2c4a#columns",
+    "col_number": "https://doi.org/21.T11969/65ba00e95e60fb8971e6#number",
+    "col_titles": "https://doi.org/21.T11969/65ba00e95e60fb8971e6#titles",
+    "rows": "https://doi.org/21.T11969/0424f6e7026fa4bc2c4a#rows",
+    "row_number": "https://doi.org/21.T11969/9bf7a8e8909bfd491b38#number",
+    "row_titles": "https://doi.org/21.T11969/9bf7a8e8909bfd491b38#titles",
+    "cells": "https://doi.org/21.T11969/9bf7a8e8909bfd491b38#cells",
+    "column": "https://doi.org/21.T11969/4607bc7c42ac8db29bfc#column",
+    "value": "https://doi.org/21.T11969/4607bc7c42ac8db29bfc#value",
+    "tab_label": "https://doi.org/21.T11969/0424f6e7026fa4bc2c4a#label"
+  }
+}

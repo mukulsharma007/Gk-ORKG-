@@ -1,0 +1,722 @@
+{
+    "ckan_dataset_id": "6044db3f-17da-4f9e-9752-93e53895c21e",
+    "file_mapping": {
+        "FS-data-analysis-PM25.json": {
+            "mapped_name": "8mmu5d8q.json",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/f79f3abe-9ef1-4a49-a5d3-e370432bf963/download/8mmu5d8q.json"
+        },
+        "covid-aqs-database_2021-03-24_version_1.csv": {
+            "mapped_name": "3esf2ud8.csv",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/7fc35e90-d921-4433-b2c5-31568b849686/download/3esf2ud8.csv"
+        },
+        "FS-figure6-PM25.png": {
+            "mapped_name": "loriw9wl.png",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/f823edc0-4684-4532-824b-b51ca446b0d6/download/loriw9wl.png"
+        },
+        "FS-data-analysis-PM25-snippet.R": {
+            "mapped_name": "eql10goq.R",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/813d9eef-9ceb-4b37-9c99-b467f67c526b/download/eql10goq.r"
+        },
+        "figure6-NO2.png": {
+            "mapped_name": "qe1b7lio.png",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/76b09826-66c5-4ee1-9c2e-ce4efece55ec/download/qe1b7lio.png"
+        },
+        "figure6-NO2.json": {
+            "mapped_name": "gqu1uvj8.json",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/be298c16-96ef-4be2-8dac-6771004ceac3/download/gqu1uvj8.json"
+        },
+        "figure6-O3.png": {
+            "mapped_name": "e2d6htgt.png",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/60021245-a81a-47a7-bfa5-a1e178a16ebd/download/e2d6htgt.png"
+        },
+        "figure6-O3.json": {
+            "mapped_name": "qhjhxro4.json",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/98863895-738f-4c8c-b527-ab714ba6ff1c/download/qhjhxro4.json"
+        },
+        "figure6-NO2-met.png": {
+            "mapped_name": "fpmka8zu.png",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/0d5b3254-61b8-4f97-b3a1-231081097af2/download/fpmka8zu.png"
+        },
+        "figure6-NO2-met.json": {
+            "mapped_name": "htxhl9b4.json",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/a38fe7a7-04e6-46a8-af3c-2e6280ba12ab/download/htxhl9b4.json"
+        },
+        "figure6-O3-met.png": {
+            "mapped_name": "04dkione.png",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/10040019-a428-4d2f-be91-e5cb1d0bae53/download/04dkione.png"
+        },
+        "figure6-O3-met.json": {
+            "mapped_name": "gd0cmohe.json",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/e119aa9a-2118-4b77-8c78-17597b47f89f/download/gd0cmohe.json"
+        },
+        "figure6-PM25.png": {
+            "mapped_name": "xl234h9h.png",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/834cda13-847f-4964-9c44-25a6833f26ae/download/xl234h9h.png"
+        },
+        "figure6-PM25.json": {
+            "mapped_name": "l0bydhwu.json",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/e60f78c5-98b2-414a-919d-1218939af4d2/download/l0bydhwu.json"
+        },
+        "statement-002-snippet.R": {
+            "mapped_name": "cg4af71j.R",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/88c2ba36-a251-41e0-85cd-39a7c7a7f1ac/download/cg4af71j.r"
+        },
+        "statement-003-snippet.R": {
+            "mapped_name": "4k4hoag7.R",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/ae2a6397-8f4e-490e-bd56-6f89973ab747/download/4k4hoag7.r"
+        },
+        "statement-004-snippet.R": {
+            "mapped_name": "40z831s8.R",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/ec282cf9-5083-45ee-9108-6de5d7cac67a/download/40z831s8.r"
+        },
+        "statement-005-snippet.R": {
+            "mapped_name": "b7loko5e.R",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/4a1c54e7-7eb4-44d0-ae84-ad082e83efae/download/b7loko5e.r"
+        },
+        "statement-006-snippet.R": {
+            "mapped_name": "1jvkppcw.R",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/1670e71e-dd8c-465f-be4d-7f1bd6768e89/download/1jvkppcw.r"
+        },
+        "figure5-NO2.json": {
+            "mapped_name": "20m92cj6.json",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/f0d35ba2-483e-4e02-a276-c4be16192254/download/20m92cj6.json"
+        },
+        "figure5-NOx.json": {
+            "mapped_name": "rhbr8u0p.json",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/9201be10-fc6c-4ba6-a5f4-32a698d4154a/download/rhbr8u0p.json"
+        },
+        "figure5-CO.json": {
+            "mapped_name": "lz1t1ixo.json",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/7c8c1a7f-e95f-444d-a7cb-9170120a3b07/download/lz1t1ixo.json"
+        },
+        "figure5-PM10.json": {
+            "mapped_name": "nl74pll6.json",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/ce0bea07-ca52-46f6-a45d-ff5ea507740b/download/nl74pll6.json"
+        },
+        "figure5-PM25.json": {
+            "mapped_name": "hn1xuqld.json",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/a92415c0-c7ae-4378-8055-198d59939232/download/hn1xuqld.json"
+        },
+        "figure5-SO2.json": {
+            "mapped_name": "01sdnxgn.json",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/f4a467c7-9cd9-4c1d-8937-3a73b9033f5d/download/01sdnxgn.json"
+        },
+        "figure5-NH3.json": {
+            "mapped_name": "i9nujyo0.json",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/32f54b8d-d952-4a31-94e7-270ee7dcabca/download/i9nujyo0.json"
+        },
+        "figure5-NMVOCS.json": {
+            "mapped_name": "se8za31m.json",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/abd912b9-8be1-4dbc-96a7-4e8499b7a7d2/download/se8za31m.json"
+        },
+        "figure5-AOD.json": {
+            "mapped_name": "utt7daq2.json",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/21239451-574e-4637-8a39-d74f7804f806/download/utt7daq2.json"
+        },
+        "figure5-BC.json": {
+            "mapped_name": "qv8f1vly.json",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/7c632173-d653-4463-adfe-118b1dfb02c0/download/qv8f1vly.json"
+        },
+        "figure5-AQI.json": {
+            "mapped_name": "t8ajr1ma.json",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/6de5dbf3-83e0-4fec-82dd-34c92af221ed/download/t8ajr1ma.json"
+        },
+        "figure5-O3.json": {
+            "mapped_name": "oe20cbdv.json",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/6cd06d2c-7a12-40e2-9d14-251c9804051b/download/oe20cbdv.json"
+        },
+        "statement-007-snippet.R": {
+            "mapped_name": "2mlwakpi.R",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/f59de1ec-2b41-4107-995f-37d8ea876d48/download/2mlwakpi.r"
+        },
+        "statement-008-snippet.R": {
+            "mapped_name": "7629u9ld.R",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/94b2d301-7e7c-4da2-a5fa-689a66c099fd/download/7629u9ld.r"
+        },
+        "statement-009-snippet.R": {
+            "mapped_name": "808io5ka.R",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/903906f9-4abc-46a3-ae03-a7dc64727e3b/download/808io5ka.r"
+        },
+        "statement-010-snippet.R": {
+            "mapped_name": "7iswqixw.R",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/bae997aa-8752-4490-9fae-cb0343419d7d/download/7iswqixw.r"
+        },
+        "statement-011-snippet.R": {
+            "mapped_name": "cbn1gcwg.R",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/c1c8ccd3-fc9d-409a-a3af-2b5f8e9f7b4a/download/cbn1gcwg.r"
+        },
+        "statement-012-snippet.R": {
+            "mapped_name": "3risd6im.R",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/08845fe6-dabd-433b-9ac4-7ac94cf646e5/download/3risd6im.r"
+        },
+        "statement-013-snippet.R": {
+            "mapped_name": "86xchu1h.R",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/95d3b1ce-86bf-42cd-83d0-eff50e5e6df5/download/86xchu1h.r"
+        },
+        "statement-014-snippet.R": {
+            "mapped_name": "8zcox9zz.R",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/9a9048fa-ffbe-4639-914b-d95467aabb27/download/8zcox9zz.r"
+        },
+        "statement-015-snippet.R": {
+            "mapped_name": "94dbkvzo.R",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/d1cb2c1c-c8c8-40b1-b383-a2bfc1477c3a/download/94dbkvzo.r"
+        },
+        "statement-016-snippet.R": {
+            "mapped_name": "3vzekd2p.R",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/303bde5a-976e-44b0-818f-cb1ffc72b2f2/download/3vzekd2p.r"
+        },
+        "statement-017-snippet.R": {
+            "mapped_name": "cnfv9km9.R",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/cc03a9cd-7406-4e99-b37d-2a46adda6d82/download/cnfv9km9.r"
+        },
+        "statement-018-snippet.R": {
+            "mapped_name": "exf1um6g.R",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/53a30bec-3952-4729-b83a-0677344db87a/download/exf1um6g.r"
+        },
+        "figure5-NO2.png": {
+            "mapped_name": "0kp0d2yw.png",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/adfe8cc5-a33f-4723-8da6-df1ae0b1217a/download/0kp0d2yw.png"
+        },
+        "figure5-NOx.png": {
+            "mapped_name": "bic722mf.png",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/a5ba7fd5-f22d-49f1-8cb1-fb27499d6d11/download/bic722mf.png"
+        },
+        "figure5-CO.png": {
+            "mapped_name": "k2eyoalx.png",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/6785f3f1-e285-429c-86c7-d92d3cc4ad52/download/k2eyoalx.png"
+        },
+        "figure5-PM25.png": {
+            "mapped_name": "tznr5i6b.png",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/ec40aba6-0ead-4f7c-80d2-d4dee5d07170/download/tznr5i6b.png"
+        },
+        "figure5-O3.png": {
+            "mapped_name": "grdp8zo5.png",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/136c37bd-568f-4515-87d7-66c8d8880976/download/grdp8zo5.png"
+        },
+        "figure5-PM10.png": {
+            "mapped_name": "so05la4r.png",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/0c166d85-5588-43ea-810f-f41f194c56dc/download/so05la4r.png"
+        },
+        "figure5-SO2.png": {
+            "mapped_name": "24ib2fml.png",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/8346c458-539e-4977-aa21-0501c3b8eaa1/download/24ib2fml.png"
+        },
+        "figure5-NH3.png": {
+            "mapped_name": "daig69x5.png",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/466a3442-c68d-4097-8529-63f7aef0f204/download/daig69x5.png"
+        },
+        "figure5-NMVOCS.png": {
+            "mapped_name": "tu6qsi8m.png",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/477a326e-799b-4d66-a85d-052c5094ad9e/download/tu6qsi8m.png"
+        },
+        "figure5-AOD.png": {
+            "mapped_name": "yqub7d0t.png",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/ba2bdb4e-b4bb-4b9b-aba6-bee0a32c2ade/download/yqub7d0t.png"
+        },
+        "figure5-BC.png": {
+            "mapped_name": "mglwwch3.png",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/3615fd2a-bb19-43a8-97bf-500caa8b7d1f/download/mglwwch3.png"
+        },
+        "figure5-AQI.png": {
+            "mapped_name": "hmhj9gwu.png",
+            "resource_url": "https://service.tib.eu/ldmservice/dataset/6044db3f-17da-4f9e-9752-93e53895c21e/resource/2b3428cc-7670-4519-a324-028877454450/download/hmhj9gwu.png"
+        }
+    },
+    "chapters": {},
+    "articles": {
+        "8bwt5qxw": {
+            "identifier": "https://doi.org/10.1525/elementa.2021.00176",
+            "title": "The global impacts of COVID-19 lockdowns on urban air pollution: A critical review and recommendations",
+            "person_ids": [
+                "4v8qy133",
+                "4wa0m3uy",
+                "ercuwkyn",
+                "7pa048nx",
+                "4efq0q2s",
+                "72r5kvft",
+                "a6wafn43",
+                "eux4rlzi",
+                "5s9j5x36",
+                "5qggck0a",
+                "8air4d1b"
+            ],
+            "abstract": "The coronavirus-19 (COVID-19) pandemic led to government interventions to limit the spread of the disease which are unprecedented in recent history; for example, stay at home orders led to sudden decreases in atmospheric emissions from the transportation sector. In this review article, the current understanding of the influence of emission reductions on atmospheric pollutant concentrations and air quality is summarized for nitrogen dioxide (NO2), particulate matter (PM2.5), ozone (O3), ammonia, sulfur dioxide, black carbon, volatile organic compounds, and carbon monoxide (CO). In the first 7 months following the onset of the pandemic, more than 200 papers were accepted by peer-reviewed journals utilizing observations from ground-based and satellite instruments. Only about one-third of this literature incorporates a specific method for meteorological correction or normalization for comparing data from the lockdown period with prior reference observations despite the importance of doing so on the interpretation of results. We use the government stringency index (SI) as an indicator for the severity of lockdown measures and show how key air pollutants change as the SI increases. The observed decrease of NO2 with increasing SI is in general agreement with emission inventories that account for the lockdown. Other compounds such as O3, PM2.5, and CO are also broadly covered. Due to the importance of atmospheric chemistry on O3 and PM2.5 concentrations, their responses may not be linear with respect to primary pollutants. At most sites, we found O3 increased, whereas PM2.5 decreased slightly, with increasing SI. Changes of other compounds are found to be understudied. We highlight future research needs for utilizing the emerging data sets as a preview of a future state of the atmosphere in a world with targeted permanent reductions of emissions. Finally, we emphasize the need to account for the effects of meteorology, emission trends, and atmospheric chemistry when determining the lockdown effects on pollutant concentrations.",
+            "publication_date": "2021-04-02",
+            "periodical_name": "Elementa: Science of the Anthropocene",
+            "periodical_url": "https://online.ucpress.edu/elementa",
+            "publisher_name": "University of California Press",
+            "publisher_url": "https://www.ucpress.edu"
+        }
+    },
+    "datasets": {},
+    "subject_areas": {
+        "489kjrgh": {
+            "name": "Atmospheric Science"
+        }
+    },
+    "affiliations": {
+        "2f91utsi": {
+            "identifier": "https://ror.org/02nv7yv05",
+            "name": "J\u00fclich Research Centre",
+            "url": "https://www.fz-juelich.de"
+        },
+        "7ip6jvm2": {
+            "identifier": "https://ror.org/03f4jbs89",
+            "name": "NOAA Chemical Sciences Laboratory",
+            "url": "https://csl.noaa.gov/"
+        },
+        "5vm97w4u": {
+            "identifier": "https://ror.org/05dfgh554",
+            "name": "Royal Netherlands Meteorological Institute",
+            "url": "https://www.knmi.nl/"
+        }
+    },
+    "persons": {
+        "4v8qy133": {
+            "identifier": {},
+            "name": "Georgios I. Gkatzelis",
+            "family_name": "Gkatzelis",
+            "given_name": "Georgios I.",
+            "affiliation_id": "2f91utsi"
+        },
+        "4wa0m3uy": {
+            "identifier": {},
+            "name": "Jessica B. Gilman",
+            "family_name": "Gilman",
+            "given_name": "Jessica B.",
+            "affiliation_id": "7ip6jvm2"
+        },
+        "ercuwkyn": {
+            "identifier": {},
+            "name": "Steven S. Brown",
+            "family_name": "Brown",
+            "given_name": "Steven S.",
+            "affiliation_id": "7ip6jvm2"
+        },
+        "7pa048nx": {
+            "identifier": {},
+            "name": "Henk Eskes",
+            "family_name": "Eskes",
+            "given_name": "Henk",
+            "affiliation_id": "5vm97w4u"
+        },
+        "4efq0q2s": {
+            "identifier": {},
+            "name": "Ana Rita Gomes",
+            "family_name": "Gomes",
+            "given_name": "Ana Rita",
+            "affiliation_id": "2f91utsi"
+        },
+        "72r5kvft": {
+            "identifier": {},
+            "name": "Anne C. Lange",
+            "family_name": "Lange",
+            "given_name": "Anne C.",
+            "affiliation_id": "2f91utsi"
+        },
+        "a6wafn43": {
+            "identifier": {},
+            "name": "Brian C. McDonald",
+            "family_name": "McDonald",
+            "given_name": "Brian C.",
+            "affiliation_id": "7ip6jvm2"
+        },
+        "eux4rlzi": {
+            "identifier": {},
+            "name": "Jeff Peischl",
+            "family_name": "Peischl",
+            "given_name": "Jeff",
+            "affiliation_id": "7ip6jvm2"
+        },
+        "5s9j5x36": {
+            "identifier": {},
+            "name": "Andreas Petzold",
+            "family_name": "Petzold",
+            "given_name": "Andreas",
+            "affiliation_id": "2f91utsi"
+        },
+        "5qggck0a": {
+            "identifier": {},
+            "name": "Chelsea R. Thompson",
+            "family_name": "Thompson",
+            "given_name": "Chelsea R.",
+            "affiliation_id": "7ip6jvm2"
+        },
+        "8air4d1b": {
+            "identifier": {},
+            "name": "Astrid Kiendler-Scharr",
+            "family_name": "Kiendler-Scharr",
+            "given_name": "Astrid",
+            "affiliation_id": "2f91utsi"
+        }
+    },
+    "concepts": {
+        "28xag80p": {
+            "label": "Meteorology",
+            "definition": "Branch of science dealing with the study of atmospheric phenomena and the short term variation of weather conditions including wind, precipitation, temperature, humidity, cloud cover, and air pressure.",
+            "seealso": "https://www.wikidata.org/entity/Q25261"
+        },
+        "7434zydx": {
+            "label": "PM2.5",
+            "definition": "Particulates of 2.5 micrometers or less.",
+            "seealso": "https://www.wikidata.org/entity/Q48035814"
+        },
+        "5ycksyr8": {
+            "label": "NO2",
+            "definition": "Nitrogen dioxide: chemical compound.",
+            "seealso": "https://www.wikidata.org/entity/Q207895"
+        },
+        "22ro0lw7": {
+            "label": "O3",
+            "definition": "Ozone: chemical compound.",
+            "seealso": "https://www.wikidata.org/entity/Q36933"
+        },
+        "6z3zqjmd": {
+            "label": "PM10",
+            "definition": "Particulates of 10 micrometers or less.",
+            "seealso": "https://www.wikidata.org/entity/Q48035511"
+        },
+        "alcxcu3z": {
+            "label": "NOx",
+            "definition": "Nitrogen oxides in atmosphere.",
+            "seealso": "https://www.wikidata.org/entity/Q20962970"
+        },
+        "1rbrzxrd": {
+            "label": "CO",
+            "definition": "Carbon monoxide: chemical compound.",
+            "seealso": "https://www.wikidata.org/entity/Q2025"
+        },
+        "axyfmb5j": {
+            "label": "SO2",
+            "definition": "Sulfur dioxide: chemical compound",
+            "seealso": "https://www.wikidata.org/entity/Q5282"
+        },
+        "80g45ujq": {
+            "label": "NH3",
+            "definition": "Ammonia: chemical compound.",
+            "seealso": "https://www.wikidata.org/entity/Q4087"
+        },
+        "2glq98qr": {
+            "label": "NMVOCs",
+            "definition": "Non-methane volatile organic compound.",
+            "seealso": "https://www.wikidata.org/entity/Q16963326"
+        },
+        "71wswqw9": {
+            "label": "AOD",
+            "definition": "Aerosol optical depth.",
+            "seealso": "https://www.wikidata.org/entity/Q122831678"
+        },
+        "6lgagjgf": {
+            "label": "BC",
+            "definition": "Black carbon: atmospheric soot; component of fine particulate matter.",
+            "seealso": "https://www.wikidata.org/entity/Q3233590"
+        },
+        "e91ctjl6": {
+            "label": "AQI",
+            "definition": "Air quality index: measure of pollution.",
+            "seealso": "https://www.wikidata.org/entity/Q2364111"
+        },
+        "29lzy83d": {
+            "label": "Stringency index",
+            "definition": "The COVID-19 Government Response Stringency Index is the baseline measure of variation in governments\u2019 responses within the Oxford COVID-19 government response tracker (OxCGRT). It is based on 7 indicators of government responce: school closing, workplace closing, cancellation of public events, public info campaigns, restrictions on internal movement, and interational travel controls.",
+            "seealso": "https://en.unesco.org/inclusivepolicylab/sites/default/files/learning/document/2020/4/BSG-WP-2020-031-v3.0.pdf"
+        }
+    },
+    "measures": {},
+    "variables": {},
+    "objects_of_interest": {},
+    "properties": {},
+    "constraints": {},
+    "operations": {},
+    "units": {},
+    "statements": {
+        "3opifrjk": {
+            "json_file_name": "FS-data-analysis-PM25.json",
+            "label": "For studies that accounted for the effects of meteorology, binned stringency index median change in PM2.5 decreased from -10% to -30% with increasing stringency index.",
+            "concept_ids": [
+                "28xag80p",
+                "7434zydx",
+                "29lzy83d"
+            ],
+            "component_ids": []
+        },
+        "aftdh8jp": {
+            "json_file_name": "figure6-NO2-met.json",
+            "label": "For studies that accounted for the effects of meteorology, binned stringency index median change in NO2 decreased from -13% to -44% with increasing stringency index.",
+            "concept_ids": [
+                "28xag80p",
+                "5ycksyr8",
+                "29lzy83d"
+            ],
+            "component_ids": []
+        },
+        "26wbas7h": {
+            "json_file_name": "figure6-O3-met.json",
+            "label": "For studies that accounted for the effects of meteorology, binned stringency index median change in O3 ranged from 0% to 9%.",
+            "concept_ids": [
+                "28xag80p",
+                "22ro0lw7",
+                "29lzy83d"
+            ],
+            "component_ids": []
+        },
+        "bsg8dbma": {
+            "json_file_name": "figure6-PM25.json",
+            "label": " For studies that did not accounted for the effects of meteorology, binned stringency index median change in PM2.5 decreased from -20% to -31% with increasing stringency index.",
+            "concept_ids": [
+                "28xag80p",
+                "7434zydx",
+                "29lzy83d"
+            ],
+            "component_ids": []
+        },
+        "0xibp01i": {
+            "json_file_name": "figure6-NO2.json",
+            "label": "For studies that did not accounted for the effects of meteorology, binned stringency index median change in NO2 slightly decreased from -34% to -38% with increasing stringency index.",
+            "concept_ids": [
+                "28xag80p",
+                "5ycksyr8",
+                "29lzy83d"
+            ],
+            "component_ids": []
+        },
+        "elrvds10": {
+            "json_file_name": "figure6-O3.json",
+            "label": " For studies that did not accounted for the effects of meteorology, binned stringency index median change in O3 ranged from 6% to 8%.",
+            "concept_ids": [
+                "28xag80p",
+                "22ro0lw7",
+                "29lzy83d"
+            ],
+            "component_ids": []
+        },
+        "3e1l3nwg": {
+            "json_file_name": "figure5-NO2.json",
+            "label": "The median change in NO2 ranged from -20% in west Asia to -54% in Southeast Asia, except for Africa, where a 74% reduction was found based only on two datasets.",
+            "concept_ids": [
+                "5ycksyr8"
+            ],
+            "component_ids": []
+        },
+        "6ezec81o": {
+            "json_file_name": "figure5-NOx.json",
+            "label": "The median change in NOx ranged from -26% in South America to -59% in Europe, except for South Asia, where a -67% reduction was found based only on two datasets. ",
+            "concept_ids": [
+                "alcxcu3z"
+            ],
+            "component_ids": []
+        },
+        "274u6kjs": {
+            "json_file_name": "figure5-CO.json",
+            "label": "The median change in CO ranged from -16% in North America to -35% in South America, except for Central Asia, where a 49% reduction was found based only on one dataset. ",
+            "concept_ids": [
+                "1rbrzxrd"
+            ],
+            "component_ids": []
+        },
+        "0kob6x8t": {
+            "json_file_name": "figure5-PM25.json",
+            "label": "The median change in PM2.5 ranged from -10% in Europe to -40% in South Asia. ",
+            "concept_ids": [
+                "7434zydx"
+            ],
+            "component_ids": []
+        },
+        "3ff0jq3g": {
+            "json_file_name": "figure5-PM10.json",
+            "label": "The median change in PM10 ranged from -8% in South America to -40% in South Asia, except for Africa, where a 64% reduction was found based only on two datasets. ",
+            "concept_ids": [
+                "6z3zqjmd"
+            ],
+            "component_ids": []
+        },
+        "81faajit": {
+            "json_file_name": "figure5-O3.json",
+            "label": "O3 is the only pollutant with an overall median increase; the changes ranged from -15% in Central Asia to 18% in Southeast Asia, except for Africa, where a 20% increase was found based only on one dataset. ",
+            "concept_ids": [
+                "22ro0lw7"
+            ],
+            "component_ids": []
+        },
+        "0oyl3u6l": {
+            "json_file_name": "figure5-SO2.json",
+            "label": "The median change in SO2 ranged from -5% in Europe to -41% in West Asia, except for Africa, where a 49% reduction was found based only on one dataset. ",
+            "concept_ids": [
+                "axyfmb5j"
+            ],
+            "component_ids": []
+        },
+        "76wlokkl": {
+            "json_file_name": "figure5-NH3.json",
+            "label": "The change in NH3 was only studied in South Asia where the median decreased by 20%.",
+            "concept_ids": [
+                "80g45ujq"
+            ],
+            "component_ids": []
+        },
+        "avqya5e2": {
+            "json_file_name": "figure5-NMVOCS.json",
+            "label": "The median change in NMVOCs ranged from -14% in South America to -58% in Europe. ",
+            "concept_ids": [
+                "2glq98qr"
+            ],
+            "component_ids": []
+        },
+        "aerhbn83": {
+            "json_file_name": "figure5-AOD.json",
+            "label": "The median change in AOD ranged from -19% in East Asia to -9% in Europe. ",
+            "concept_ids": [
+                "71wswqw9"
+            ],
+            "component_ids": []
+        },
+        "cv5pyodk": {
+            "json_file_name": "figure5-BC.json",
+            "label": "The median change in BC ranged from -22% in North America to -66% in Oceania; none of the five included world regions contributed more than three datasets. ",
+            "concept_ids": [
+                "6lgagjgf"
+            ],
+            "component_ids": []
+        },
+        "enn7cojj": {
+            "json_file_name": "figure5-AQI.json",
+            "label": "The median change in AQI ranged from -35% in South Asia to 22% in West Asia. ",
+            "concept_ids": [
+                "e91ctjl6"
+            ],
+            "component_ids": []
+        }
+    },
+    "scripts": {
+        "68c7441z": {
+            "mapped_name": "eql10goq.R"
+        },
+        "8ybews5q": {
+            "mapped_name": "cg4af71j.R"
+        },
+        "4r9gkb19": {
+            "mapped_name": "4k4hoag7.R"
+        },
+        "860njjf0": {
+            "mapped_name": "40z831s8.R"
+        },
+        "f263o8s0": {
+            "mapped_name": "b7loko5e.R"
+        },
+        "1dwuh92k": {
+            "mapped_name": "1jvkppcw.R"
+        },
+        "4nyqpd1b": {
+            "mapped_name": "2mlwakpi.R"
+        },
+        "4hit6gst": {
+            "mapped_name": "7629u9ld.R"
+        },
+        "0edtj67w": {
+            "mapped_name": "808io5ka.R"
+        },
+        "45ep61it": {
+            "mapped_name": "7iswqixw.R"
+        },
+        "enreo7rg": {
+            "mapped_name": "cbn1gcwg.R"
+        },
+        "8iqhbhem": {
+            "mapped_name": "3risd6im.R"
+        },
+        "a57qu9vu": {
+            "mapped_name": "86xchu1h.R"
+        },
+        "9d5sh2s9": {
+            "mapped_name": "8zcox9zz.R"
+        },
+        "1bfzprq0": {
+            "mapped_name": "94dbkvzo.R"
+        },
+        "bnjsx5ar": {
+            "mapped_name": "3vzekd2p.R"
+        },
+        "f30pn85v": {
+            "mapped_name": "cnfv9km9.R"
+        },
+        "2tr3pfmx": {
+            "mapped_name": "exf1um6g.R"
+        }
+    },
+    "data": {
+        "8elbqice": {
+            "mapped_name": "3esf2ud8.csv"
+        }
+    },
+    "binaries": {},
+    "images": {
+        "cev13u3z": {
+            "mapped_name": "loriw9wl.png"
+        },
+        "dqybx6lc": {
+            "mapped_name": "qe1b7lio.png"
+        },
+        "6jf1jj4g": {
+            "mapped_name": "e2d6htgt.png"
+        },
+        "ef4ai14j": {
+            "mapped_name": "fpmka8zu.png"
+        },
+        "aa6vclr0": {
+            "mapped_name": "04dkione.png"
+        },
+        "73zo7awz": {
+            "mapped_name": "xl234h9h.png"
+        },
+        "89da823u": {
+            "mapped_name": "0kp0d2yw.png"
+        },
+        "bk9gsp35": {
+            "mapped_name": "bic722mf.png"
+        },
+        "bslgniit": {
+            "mapped_name": "k2eyoalx.png"
+        },
+        "bp1v07cc": {
+            "mapped_name": "tznr5i6b.png"
+        },
+        "c34od85f": {
+            "mapped_name": "grdp8zo5.png"
+        },
+        "6en7yt85": {
+            "mapped_name": "so05la4r.png"
+        },
+        "c6d05sj6": {
+            "mapped_name": "24ib2fml.png"
+        },
+        "84hgk6d7": {
+            "mapped_name": "daig69x5.png"
+        },
+        "cqn78sn2": {
+            "mapped_name": "tu6qsi8m.png"
+        },
+        "6mgb1nll": {
+            "mapped_name": "yqub7d0t.png"
+        },
+        "0a0adq2n": {
+            "mapped_name": "mglwwch3.png"
+        },
+        "7p4ouxcr": {
+            "mapped_name": "hmhj9gwu.png"
+        }
+    },
+    "resource": {
+        "title": "Impact of COVID-19 lockdowns on PM2.5 concentration in urban air",
+        "person_ids": [
+            "4v8qy133"
+        ],
+        "description": "We report on the impact of COVID-19 lockdowns on the concentration of NO2, NOx, CO, PM2.5, PM10, O3, SO2, NH3, NMVOCs, AOD, BC, and the Air Quality Index. All of these urban air pollutants were reduced during lockdown, except for O\u2083, which increased in most world regions. For the three of the most widely studied pollutants, we differentiate according to the government stringency index. After accounting for meteorological factors, we found that the decrease in NO2 and PM2.5 concentrations was more pronounced with more stringent lockdown measures, while there was no effect on O\u2083.",
+        "status": "unpublished",
+        "subject_area_ids": [
+            "489kjrgh"
+        ],
+        "related_work_ids": [
+            "8bwt5qxw"
+        ]
+    }
+}
